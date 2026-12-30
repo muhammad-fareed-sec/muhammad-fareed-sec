@@ -1,16 +1,53 @@
-## Hi there 👋
 
-<!--
-**muhammad-fareed-sec/muhammad-fareed-sec** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Hi, I'm Muhammad Fareed 👋</h1>
 
-Here are some ideas to get you started:
+<h3 align="center">
+  AI Engineering | Cybersecurity | Information Technology
+</h3>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center">
+  An IT student passionate about building intelligent systems,
+  exploring cybersecurity, and developing technology-driven solutions.
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+- 🎓 Information Technology Student
+- 🤖 Interested in Artificial Intelligence & Machine Learning
+- 🔐 Exploring Cybersecurity and Information Security
+- 🐍 Working with Python and exploring its applications
+- 🌱 Continuously learning and improving my technical skills
+- 🎯 Aspiring AI Engineer and Cybersecurity Professional
+
+### 💻 Areas of Interest
+
+- Artificial Intelligence & Machine Learning
+- Cybersecurity & Ethical Hacking
+- Python Development
+- Web Development
+- Intelligent Automation
+
+### 🛠️ Technologies & Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,html,css,js,flask,sqlite,git,github,vscode" />
+</p>
+
+### 📚 Currently Learning
+
+- Machine Learning Fundamentals
+- Cybersecurity Fundamentals
+- Network Security
+- AI-powered Applications
+
+### 🎯 My Goal
+
+To develop practical skills in Artificial Intelligence and Cybersecurity and build meaningful solutions that solve real-world problems.
+
+---
+
+<p align="center">
+  <b>Learning • Building • Improving</b>
+</p>
